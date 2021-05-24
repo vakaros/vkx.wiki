@@ -1,5 +1,3 @@
-# Vakaros VXK Format Specification
-
 #### VKX Version: 1.0
 
 ### Abstract
