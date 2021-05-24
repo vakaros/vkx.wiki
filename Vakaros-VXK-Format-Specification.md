@@ -156,7 +156,7 @@ Payload Total Size: 18 bytes
 
 | Index | Type | Length | Description                                 |
 | ----- | ---- | ------ | ------------------------------------------- |
-| 0     | U8   | 8      | <unused>                                    |
+| 0     | U8   | 8      | Unused.                                     |
 | 1     | X4   | 4      | Bitfield of configuration states, see table |
 | 2     | U1   | 1      | Telemetry logging rate in Hz                |
 
