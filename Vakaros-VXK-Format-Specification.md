@@ -1,4 +1,4 @@
-#### VKX Version: 1.0
+#### VKX Version: 1.1
 
 ### Abstract
 
@@ -19,7 +19,8 @@ This document uses the following type IDs to describe primitive data types. All 
 | I4   | 4             | Signed 32-bit integer                                  |
 | F4   | 4             | 32-bit IEEE 754 single precision floating point number |
 | X4   | 4             | 32-bit bitfield                                        |
-| S32  | 32            | Fixed-size string                                      |
+| S4   | 4             | Fixed-size string (4 bytes)                            |
+| S32  | 32            | Fixed-size string (32 bytes)                           |
 
 ### 
 
@@ -170,6 +171,71 @@ Payload Total Size: 13 bytes
 | 1-31      | Unused                                 |
 
 
+### `0x0A` Wind
+
+Reading from a Calypso Wind Sensor
+
+| Index | Type | Length | Description                               |
+| ----- | ---- | ------ | ------------------------------------------|
+| 0     | U8   | 8      | Unix timestamp in milliseconds UTC        |
+| 1     | F4   | 4      | Wind direction, in degrees                |
+| 2     | F4   | 4      | Wind speed in m/s                         |
+
+Payload Total Size: 16 bytes
+
+
+### `0x0B` Speed Through Water
+
+Speed through water reading from a transducer
+
+| Index | Type | Length | Description                                 |
+| ----- | ---- | ------ | --------------------------------------------|
+| 0     | U8   | 8      | Unix timestamp in milliseconds UTC          |
+| 1     | F4   | 4      | Speed of water in forward direction, m/s    |
+| 2     | F4   | 4      | Speed of water in horizontal direction, m/s |
+
+Payload Total Size: 16 bytes
+
+
+### `0x0C` Depth
+
+Depth reading from a transducer
+
+| Index | Type | Length | Description                                 |
+| ----- | ---- | ------ | --------------------------------------------|
+| 0     | U8   | 8      | Unix timestamp in milliseconds UTC          |
+| 1     | F4   | 4      | Depth, in meters                            |
+
+Payload Total Size: 12 bytes
+
+
+### `0x0D` Temperature
+
+Temperature reading from a transducer
+
+| Index | Type | Length | Description                                 |
+| ----- | ---- | ------ | --------------------------------------------|
+| 0     | U8   | 8      | Unix timestamp in milliseconds UTC          |
+| 1     | F4   | 4      | Temperature, in meters                      |
+
+Payload Total Size: 12 bytes
+
+
+### `0x0F` Load
+
+Load reading from a Cyclops load cell
+
+| Index | Type | Length | Description                                 |
+| ----- | ---- | ------ | --------------------------------------------|
+| 0     | U8   | 8      | Unix timestamp in milliseconds UTC          |
+| 1     | S4   | 4      | Sensor short name                           |
+| 2     | F4   | 4      | Load amount                                 |
+
+Payload Total Size: 16 bytes
+
+#### Measurement Units
+
+
 
 ## Vakaros Internal Messages
 
@@ -179,6 +245,7 @@ The following rows are used internally but because VKX is fixed-size they need t
 | ------ | --------------------- |
 | `0x01` | 32                    |
 | `0x07` | 12                    |
+| `0x0E` | 12                    |
 
 
 
@@ -187,5 +254,6 @@ The following rows are used internally but because VKX is fixed-size they need t
 | Revision | Date        | Comments     |
 | :------- | ----------- | ------------ |
 | R01      | 24-May-2021 | VKX 1.0 Spec |
+| R02      | 14-Dec-2022 | VKX 1.1 Spec |
 
 
