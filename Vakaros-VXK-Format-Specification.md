@@ -245,7 +245,7 @@ The following rows are used internally but because VKX is fixed-size they need t
 | ------ | --------------------- |
 | `0x01` | 32                    |
 | `0x07` | 12                    |
-| `0x0E` | 12                    |
+| `0x0E` | 16                    |
 
 
 
@@ -255,5 +255,6 @@ The following rows are used internally but because VKX is fixed-size they need t
 | :------- | ----------- | ------------ |
 | R01      | 24-May-2021 | VKX 1.0 Spec |
 | R02      | 14-Dec-2022 | VKX 1.1 Spec |
+| R03      | 03-Mar-2023 | Fix size of `0x0E` message |
 
 
