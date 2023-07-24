@@ -209,7 +209,7 @@ Depth reading from a transducer
 Payload Total Size: 12 bytes
 
 
-### `0x0D` Temperature
+### `0x10` Temperature
 
 Temperature reading from a transducer
 
@@ -255,6 +255,6 @@ The following rows are used internally but because VKX is fixed-size they need t
 | :------- | ----------- | ------------ |
 | R01      | 24-May-2021 | VKX 1.0 Spec |
 | R02      | 14-Dec-2022 | VKX 1.1 Spec |
-| R03      | 03-Mar-2023 | Fix size of `0x0E` message |
+| R03      | 27-Apr-2023 | Fix size of `0x0E` message. Temp message has new ID of `0x10` |
 
 
