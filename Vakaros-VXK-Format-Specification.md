@@ -252,9 +252,10 @@ The following rows are used internally but because VKX is fixed-size they need t
 ### Revision History
 
 | Revision | Date        | Comments     |
-| :------- | ----------- | ------------ |
+| -------- | ----------- | ------------ |
 | R01      | 24-May-2021 | VKX 1.0 Spec |
 | R02      | 14-Dec-2022 | VKX 1.1 Spec |
-| R03      | 27-Apr-2023 | VKX 1.2. Fix size of `0x0E` message. Temp message has new ID of `0x10` |
+| R03      | 01-Mar-2023 | Fix size of `0x0E` message. |
+| R04      | 27-Apr-2023 | VKX 1.2. Temp message has new ID of `0x10` |
 
 
