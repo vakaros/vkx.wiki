@@ -1,4 +1,4 @@
-#### VKX Version: 1.2
+#### VKX Version: 1.3
 
 ### Abstract
 
@@ -246,6 +246,7 @@ The following rows are used internally but because VKX is fixed-size they need t
 | `0x01` | 32                    |
 | `0x07` | 12                    |
 | `0x0E` | 16                    |
+| `0x20` | 13                    |
 
 
 
@@ -257,5 +258,6 @@ The following rows are used internally but because VKX is fixed-size they need t
 | R02      | 14-Dec-2022 | VKX 1.1 Spec |
 | R03      | 01-Mar-2023 | Fix size of `0x0E` message. |
 | R04      | 27-Apr-2023 | VKX 1.2. Temp message has new ID of `0x10` |
+| R05      | 04-Oct-2023 | VKX 1.3 |
 
 
