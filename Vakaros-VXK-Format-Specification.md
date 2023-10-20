@@ -173,7 +173,7 @@ Payload Total Size: 13 bytes
 
 ### `0x0A` Wind
 
-Reading from a Calypso Wind Sensor
+Reading from a Calypso Wind Sensor. Both wind speed and wind direction are apparent.
 
 | Index | Type | Length | Description                               |
 | ----- | ---- | ------ | ------------------------------------------|
