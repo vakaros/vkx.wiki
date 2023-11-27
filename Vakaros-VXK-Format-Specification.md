@@ -34,11 +34,11 @@ A VKX file is seperated into "rows" that always have an unique `U16` key and a f
 
 ### `0xFF` Page Header
 
-The page header occures approximately every 2 kB and also designates which log format version is being used. 
+The page header occurs approximately every 2 kB and also designates which log format version is being used. 
 
 | Index | Type | Length | Description                        |
 | ----- | ---- | ------ | ---------------------------------- |
-| 0     | U1   | 1      | VKX format version number. 1 = 1.0 |
+| 0     | U1   | 1      | VKX format version number. See [revision history](#revision-history) |
 | 1     | -    | 6      | Internal log state                 |
 
 Payload Total Size: 7 bytes
@@ -252,12 +252,12 @@ The following rows are used internally but because VKX is fixed-size they need t
 
 ### Revision History
 
-| Revision | Date        | Comments     |
-| -------- | ----------- | ------------ |
-| R01      | 24-May-2021 | VKX 1.0 Spec |
-| R02      | 14-Dec-2022 | VKX 1.1 Spec |
-| R03      | 01-Mar-2023 | Fix size of `0x0E` message. |
-| R04      | 27-Apr-2023 | VKX 1.2. Temp message has new ID of `0x10` |
-| R05      | 04-Oct-2023 | VKX 1.3 |
+| Revision | Revision Code | Date        | Comments     |
+| -------- |---------------| ----------- | ------------ |
+| R01      | `0x00`        | 24-May-2021 | VKX 1.0 Spec |
+| R02      | `0x01`        | 14-Dec-2022 | VKX 1.1 Spec |
+| R03      | `0x02`        | 01-Mar-2023 | Fix size of `0x0E` message. |
+| R04      | `0x03`        | 27-Apr-2023 | VKX 1.2. Temp message has new ID of `0x10` |
+| R05      | `0x04`        | 04-Oct-2023 | VKX 1.3 |
 
 
