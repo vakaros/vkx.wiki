@@ -123,8 +123,8 @@ The line position packet is logged when the user sets the pin or boat. These are
 | ----- | ---- | ------ | -------------------------------------------------------- |
 | 0     | U8   | 8      | Unix timestamp in milliseconds UTC                       |
 | 1     | U1   | 1      | Line end type, see table below                           |
-| 2     | I4   | 4      | Latitude as a 32-bit integer in 10<sup>-7</sup> degrees  |
-| 3     | I4   | 4      | Longitude as a 32-bit integer in 10<sup>-7</sup> degrees |
+| 2     | F4   | 4      | Latitude as a 32-bit float.                              |
+| 3     | F4   | 4      | Longitude as a 32-bit float.                             |
 
 Payload Total Size: 17 bytes
 
@@ -259,5 +259,6 @@ The following rows are used internally but because VKX is fixed-size they need t
 | R03      | `0x02`        | 01-Mar-2023 | Fix size of `0x0E` message. |
 | R04      | `0x03`        | 27-Apr-2023 | VKX 1.2. Temp message has new ID of `0x10` |
 | R05      | `0x04`        | 04-Oct-2023 | VKX 1.3 |
+| R05-Fix  | `0x04`        | 04-Mar-2024 | Fix unit type in doc to match what's actually being exported |
 
 
