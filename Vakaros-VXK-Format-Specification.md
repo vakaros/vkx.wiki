@@ -98,7 +98,7 @@ Race timer events are logged whent he timer is set, reset, synced, or incremente
 | Index | Type | Length | Description                                                 |
 | ----- | ---- | ------ | ----------------------------------------------------------- |
 | 0     | U8   | 8      | Unix timestamp in milliseconds UTC                          |
-| 1     | U8   | 1      | Event type ID 8-bit unsigned integer, see event table below |
+| 1     | U1   | 1      | Event type ID 8-bit unsigned integer, see event table below |
 | 2     | I4   | 4      | Timer value in seconds                                      |
 
 Payload Total Size: 13 bytes
