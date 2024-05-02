@@ -216,7 +216,7 @@ Temperature reading from a transducer
 | Index | Type | Length | Description                                 |
 | ----- | ---- | ------ | --------------------------------------------|
 | 0     | U8   | 8      | Unix timestamp in milliseconds UTC          |
-| 1     | F4   | 4      | Temperature, in meters                      |
+| 1     | F4   | 4      | Temperature, in degrees C                   |
 
 Payload Total Size: 12 bytes
 
