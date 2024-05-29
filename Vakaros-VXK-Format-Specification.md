@@ -1,5 +1,6 @@
 #### VKX Version: 1.3
 
+# Deprecated: Please see [the Readme](https://github.com/vakaros/vkx/blob/main/README.md) in the repo for up-to-date documentation
 ### Abstract
 
 VKX is a basic binary serialization format used by Vakaros devices for logging. It is optimized to be compact and efficient to write. This document describes how to parse the various message types that occur in VKX files.
